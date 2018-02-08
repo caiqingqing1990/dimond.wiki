@@ -9,4 +9,15 @@
 
 
 ## 内存泄漏
-jstat -gcutil 9432 1000 300  查看 FGC 的次数 和频率
+jstat -gcutil 9432 1000 300  查看 FGC 的次数 和频率 很高
+
+## 统计信息 可以看到 占用字节
+ jmap -histo 9432
+
+## heapdump 
+jmap -dump:format=b,file=heap.hprof 9432
+只导出存活的
+jmap -dump:live,format=b,file=heapLive.hprof 2576  
+
+## threaddump
+jstack 2576 > thread.txt
