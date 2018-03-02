@@ -21,3 +21,5 @@ jmap -dump:live,format=b,file=heapLive.hprof 2576
 
 ## threaddump
 jstack 2576 > thread.txt
+
+[JVM 工具连接](http://blog.csdn.net/weitry/article/details/53284586)
